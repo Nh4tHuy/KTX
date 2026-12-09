@@ -7,7 +7,7 @@
     Mục đích: Quản lý chi phí và điểm danh phòng KTX B06203
     -->
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Tiền KTX Phòng B06203</title>
     <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
@@ -17,8 +17,9 @@
     <link rel="preconnect" href="https://script.googleusercontent.com">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <meta name="robots" content="noindex, nofollow"/>
+    <script>try{var t=localStorage.getItem("wiky-theme");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="dark"}</script>
     <style>
         :root {
             --bg-gradient-1: #f0f9ff; 
@@ -276,6 +277,184 @@
         .chibi-mouth-talking {
             animation: chibiTalk 0.4s infinite ease-in-out;
         }
+
+        /* ===== GIAO DIỆN ĐEN - TRẮNG ĐỒNG BỘ HOME WIKY ===== */
+        :root{color-scheme:dark;--w:255,255,255;--bgrgb:0,0,0;--fg:#f5f5f7;--soft:#d2d2d7;--mut:#8e8e93;--bg:#000;--card:#121214;--pri:#fff;--on:#000;--gr:#30d158;--am:#f5a524;--rd:#ff453a;--ease:cubic-bezier(.32,.72,0,1)}
+        :root[data-theme=light]{color-scheme:light;--w:0,0,0;--bgrgb:245,245,247;--fg:#1d1d1f;--soft:#424245;--mut:#6e6e73;--bg:#f5f5f7;--card:#fff;--pri:#1d1d1f;--on:#fff;--gr:#1a8f3c;--am:#b45309;--rd:#d70015}
+        html[data-theme] body{font-family:'Be Vietnam Pro',-apple-system,'Segoe UI',system-ui,sans-serif;background:var(--bg);animation:none;color:var(--fg);-webkit-font-smoothing:antialiased;transition:background .4s,color .4s}
+        html[data-theme] .floating-shapes{display:none}
+        html[data-theme] .glowing-orb{background:rgba(var(--w),.1);opacity:1;filter:blur(110px)}
+        html[data-theme] .bg-animation-area::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(var(--w),.05) 1px,transparent 1px) 0 0/72px 72px,linear-gradient(90deg,rgba(var(--w),.05) 1px,transparent 1px) 0 0/72px 72px;-webkit-mask-image:radial-gradient(ellipse at 50% 0,#000,transparent 65%);mask-image:radial-gradient(ellipse at 50% 0,#000,transparent 65%)}
+        html[data-theme] ::-webkit-scrollbar-thumb{background:rgba(var(--w),.25)}
+        /* kính */
+        html[data-theme] .glass-panel,html[data-theme] .glass-card{background:linear-gradient(160deg,rgba(var(--w),.08),rgba(var(--w),.02) 55%,rgba(var(--w),.03));border:1px solid rgba(var(--w),.1);box-shadow:0 14px 40px rgba(0,0,0,.18);backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%)}
+        html[data-theme=light] .glass-panel,html[data-theme=light] .glass-card{background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(255,255,255,.65));box-shadow:0 14px 40px rgba(0,0,0,.07),inset 0 1px 0 #fff}
+        html[data-theme] .glass-card:hover{border-color:rgba(var(--w),.3);box-shadow:0 16px 40px rgba(0,0,0,.25)}
+        html[data-theme] header.glass-panel{border-radius:0 0 28px 28px}
+        @media(min-width:768px){html[data-theme] header.glass-panel{border-radius:99px;padding-left:20px}}
+        /* nền: Tailwind -> bề mặt đen/trắng */
+        html[data-theme] [class*="bg-white"],html[data-theme] [class*="bg-slate-50"],html[data-theme] [class*="bg-slate-100"],html[data-theme] [class*="bg-slate-200"],html[data-theme] [class*="bg-gray-"],html[data-theme] [class*="bg-blue-50"],html[data-theme] [class*="bg-blue-100"],html[data-theme] [class*="bg-blue-500/10"],html[data-theme] [class*="bg-cyan-"],html[data-theme] [class*="bg-indigo-"]{background-color:rgba(var(--w),.05)}
+        html[data-theme] [class*="bg-gradient-to"]{background-image:none}
+        html[data-theme] .bg-clip-text{background-image:linear-gradient(180deg,var(--fg) 40%,var(--mut))}
+        html[data-theme] [class*="bg-emerald-"][class*="bg-emerald-50"],html[data-theme] .bg-emerald-100,html[data-theme] [class*="bg-emerald-50"]{background-color:rgba(48,209,88,.1)}
+        html[data-theme] [class*="bg-amber-"]:not(.bg-amber-400){background-color:rgba(245,165,36,.1)}
+        html[data-theme] .bg-red-100{background-color:rgba(255,69,58,.12)}
+        html[data-theme] .bg-blue-500,html[data-theme] .bg-blue-600,html[data-theme] .bg-slate-800,html[data-theme] .bg-emerald-600,html[data-theme] .from-blue-500,html[data-theme] .from-blue-600,html[data-theme] .from-emerald-500,html[data-theme] .from-emerald-600{background-color:var(--pri);color:var(--on)}
+        html[data-theme] .bg-slate-800 *,html[data-theme] .bg-blue-500 *,html[data-theme] .bg-blue-600 *{color:inherit}
+        html[data-theme] .bg-slate-900,html[data-theme] .bg-slate-950{background-color:#000}
+        html[data-theme] [class*="hover:bg-"]:hover{background-color:rgba(var(--w),.12)}
+        html[data-theme] .hover\:bg-slate-900:hover,html[data-theme] .hover\:bg-blue-700:hover,html[data-theme] .hover\:bg-blue-500:hover{background-color:var(--pri);opacity:.88}
+        html[data-theme] .hover\:text-white:hover{color:var(--fg)}
+        /* chữ */
+        html[data-theme] [class*="text-slate-8"],html[data-theme] [class*="text-slate-9"],html[data-theme] [class*="text-slate-7"],html[data-theme] [class*="text-blue-"],html[data-theme] [class*="text-indigo-"],html[data-theme] [class*="text-cyan-"],html[data-theme] [class*="text-teal-"]{color:var(--fg)}
+        html[data-theme] [class*="text-slate-6"],html[data-theme] [class*="text-slate-2"]{color:var(--soft)}
+        html[data-theme] [class*="text-slate-4"],html[data-theme] [class*="text-slate-5"]{color:var(--mut)}
+        html[data-theme] [class*="text-emerald-"]{color:var(--gr)}
+        html[data-theme] [class*="text-amber-"]{color:var(--am)}
+        html[data-theme] [class*="text-rose-"],html[data-theme] .text-red-500,html[data-theme] .text-red-600{color:var(--rd)}
+        html[data-theme] .bg-blue-500.text-white,html[data-theme] .bg-blue-600.text-white,html[data-theme] .btn-gradient-blue.text-white{color:var(--on)}
+        /* viền */
+        html[data-theme] [class*="border-slate"],html[data-theme] [class*="border-blue"],html[data-theme] [class*="border-white"],html[data-theme] [class*="border-cyan"],html[data-theme] [class*="border-indigo"],html[data-theme] [class*="border-teal"],html[data-theme] [class*="border-emerald"],html[data-theme] [class*="border-amber"]{border-color:rgba(var(--w),.12)}
+        html[data-theme] [class*="ring-"]{--tw-ring-color:rgba(var(--w),.3)}
+        html[data-theme] [class*="shadow-"]{--tw-shadow-color:rgba(0,0,0,.25)}
+        /* nút */
+        html[data-theme] .btn-gradient-blue,html[data-theme] .btn-gradient-emerald{background:var(--pri);color:var(--on);box-shadow:0 6px 24px rgba(var(--w),.14);border-radius:99px}
+        html[data-theme] .btn-gradient-blue:hover,html[data-theme] .btn-gradient-emerald:hover{background:var(--pri);box-shadow:0 8px 34px rgba(var(--w),.24);opacity:.94}
+        html[data-theme] button:active{transform:scale(.96)}
+        html[data-theme] .status-btn.active-full,html[data-theme] .self-choice-btn.selected-full{background:var(--pri);color:var(--on);border-color:var(--pri)}
+        html[data-theme] .self-choice-btn{background:rgba(var(--w),.04);border:1px solid rgba(var(--w),.14);color:var(--fg)}
+        html[data-theme] .self-choice-btn:hover{border-color:rgba(var(--w),.4)}
+        html[data-theme] .self-choice-btn.selected-morning,html[data-theme] .self-choice-btn.selected-afternoon,html[data-theme] .self-choice-btn.selected-none{background:rgba(var(--w),.1);border-color:rgba(var(--w),.5);box-shadow:none}
+        html[data-theme] input,html[data-theme] select,html[data-theme] textarea{background-color:rgba(var(--w),.05);color:var(--fg);border-color:rgba(var(--w),.14)}
+        html[data-theme] select option{background:var(--card);color:var(--fg)}
+        html[data-theme] input:focus,html[data-theme] select:focus{border-color:rgba(var(--w),.5);box-shadow:0 0 0 3px rgba(var(--w),.1);outline:none}
+        html[data-theme] :focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+        /* popup khác */
+        html[data-theme] .modal-overlay{background:rgba(0,0,0,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+        html[data-theme=light] .modal-overlay{background:rgba(245,245,247,.6)}
+        html[data-theme] .modal-overlay>div:not(.wk-m){background:var(--card);border:1px solid rgba(var(--w),.14);border-radius:28px;box-shadow:0 40px 100px rgba(0,0,0,.45)}
+        html[data-theme] .modal-overlay>div:not(.wk-m) [class*="from-blue-6"],html[data-theme] .modal-overlay>div:not(.wk-m) [class*="from-emerald-6"]{background:rgba(var(--w),.06);color:var(--fg)}
+        html[data-theme] .modal-overlay>div:not(.wk-m) [class*="from-blue-6"] *,html[data-theme] .modal-overlay>div:not(.wk-m) [class*="from-emerald-6"] *{color:var(--fg)}
+        html[data-theme] #loadingOverlay{background:rgba(var(--bgrgb),.88)}
+        html[data-theme] #zoomableImage{background:#000}
+        /* nút đổi giao diện */
+        .tg{width:40px;height:40px;border-radius:50%;border:1px solid rgba(var(--w),.15);background:rgba(var(--w),.06);color:var(--fg);display:grid;place-items:center;cursor:pointer;transition:transform .4s var(--ease),background .3s}
+        .tg:hover{transform:rotate(20deg) scale(1.08);background:rgba(var(--w),.12)}
+        .tg .tm{display:none}[data-theme=light] .tg .ts{display:none}[data-theme=light] .tg .tm{display:block}
+        /* ===== POPUP 2 CỘT (hóa đơn + QR) ===== */
+        .wk-m{position:relative;width:min(980px,100%);max-height:92vh;display:grid;grid-template-columns:1fr 1fr;border-radius:28px;overflow:hidden;background:var(--card);border:1px solid rgba(var(--w),.14);box-shadow:0 40px 100px rgba(0,0,0,.5),inset 0 1px 0 rgba(var(--w),.1);color:var(--fg)}
+        .wk-m.wk-narrow{width:min(900px,100%)}
+        .wk-l,.wk-r{padding:30px;overflow-y:auto;max-height:92vh;display:flex;flex-direction:column;gap:12px}
+        .wk-r{border-left:1px solid rgba(var(--w),.1);background:rgba(var(--w),.03)}
+        .wk-x{position:absolute;right:14px;top:14px;z-index:5;width:36px;height:36px;border-radius:50%;border:1px solid rgba(var(--w),.15);background:rgba(var(--w),.08);color:var(--fg);display:grid;place-items:center;cursor:pointer;transition:transform .3s var(--ease),background .3s}
+        .wk-x:hover{background:rgba(var(--w),.16)}
+        .wk-tag{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:500;color:var(--soft);padding:5px 14px;border-radius:99px;background:rgba(var(--w),.06);border:1px solid rgba(var(--w),.12);width:max-content}
+        .wk-l h3{font-size:clamp(28px,3.4vw,38px);font-weight:600;letter-spacing:-.035em;line-height:1.1;margin:6px 0 0;padding-right:36px}
+        .wk-sub{font-size:13px;color:var(--mut);display:flex;gap:6px;align-items:center}
+        .wk-list{display:grid;gap:8px;margin-top:4px}
+        .wk-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 15px;border-radius:14px;background:rgba(var(--w),.04);border:1px solid rgba(var(--w),.08);font-size:14px}
+        .wk-row span{color:var(--mut)}.wk-row b{font-weight:600;text-align:right;color:var(--fg)}
+        .wk-total{margin-top:4px;padding:18px 20px;border-radius:20px;background:var(--pri);color:var(--on);display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+        .wk-total small{font-size:12px;opacity:.65;display:block;margin-bottom:2px}
+        .wk-total b{font-size:clamp(26px,3.2vw,34px);font-weight:600;letter-spacing:-.03em;line-height:1.1;color:var(--on)}
+        .wk-ph{font-size:12px;font-weight:600;color:var(--soft);display:flex;align-items:center;gap:8px}
+        .wk-img{position:relative;flex:1;min-height:340px;border-radius:20px;overflow:hidden;background:#000;border:1px solid rgba(var(--w),.14);cursor:zoom-in}
+        .wk-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:transform .5s var(--ease)}
+        .wk-img:hover img{transform:scale(1.03)}
+        .wk-img .zm{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:7px;font-size:12px;font-weight:500;padding:7px 14px;border-radius:99px;background:rgba(0,0,0,.65);color:#fff;backdrop-filter:blur(10px)}
+        .wk-hint{font-size:12px;color:var(--mut);text-align:center}
+        .wk-qr{position:relative;flex:1;min-height:320px;border-radius:22px;background:#fff;display:grid;place-items:center;padding:16px;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+        .wk-qr img{width:100%;max-width:360px;height:auto;display:block;opacity:0;transition:opacity .4s}
+        .wk-qr.ok img{opacity:1}
+        .wk-qr::after{content:"";position:absolute;width:30px;height:30px;border-radius:50%;border:3px solid #ddd;border-top-color:#111;animation:wkspin .8s linear infinite}
+        .wk-qr.ok::after{display:none}
+        @keyframes wkspin{to{transform:rotate(360deg)}}
+        .wk-cp{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:14px;background:rgba(var(--w),.04);border:1px solid rgba(var(--w),.08)}
+        .wk-cp small{display:block;font-size:11px;color:var(--mut)}.wk-cp p{font-weight:600;font-size:14px;word-break:break-word}
+        .wk-cp button{flex:none;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:500;padding:7px 12px;border-radius:99px;border:1px solid rgba(var(--w),.18);background:rgba(var(--w),.06);color:var(--fg);cursor:pointer;transition:background .3s}
+        .wk-cp button:hover{background:rgba(var(--w),.14)}
+        .wk-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:46px;border:0;border-radius:99px;background:var(--pri);color:var(--on);font:inherit;font-size:14px;font-weight:500;cursor:pointer;box-shadow:0 6px 24px rgba(var(--w),.14);transition:box-shadow .3s,transform .1s}
+        .wk-btn:hover{box-shadow:0 8px 34px rgba(var(--w),.26)}
+        .wk-av{width:46px;height:46px;border-radius:15px;background:var(--pri);color:var(--on);display:grid;place-items:center;font-weight:600;font-size:20px;flex:none}
+        .wk-m.wk-solo{grid-template-columns:1fr;width:min(480px,100%)}.wk-m.wk-solo .wk-r{display:none}
+        .wk-note{padding:14px 16px;border-radius:16px;background:rgba(var(--w),.04);border:1px solid rgba(var(--w),.1)}
+        @media(max-width:820px){.wk-m,.wk-m.wk-narrow{grid-template-columns:1fr;overflow-y:auto}.wk-l,.wk-r{max-height:none;overflow:visible;padding:22px}.wk-r{border-left:0;border-top:1px solid rgba(var(--w),.1)}.wk-img{min-height:300px}.wk-qr{min-height:260px}}
+
+        /* ===== SỬA TRÙNG MÀU + CHIBI XÁM ĐEN + TỐI ƯU MOBILE / LAPTOP ===== */
+        html[data-theme] .from-blue-500 *,html[data-theme] .from-blue-600 *,html[data-theme] .from-emerald-500 *,html[data-theme] .from-emerald-600 *,html[data-theme] .bg-blue-500 *,html[data-theme] .bg-blue-600 *,html[data-theme] .bg-emerald-600 *,html[data-theme] .btn-gradient-blue *,html[data-theme] .btn-gradient-emerald *{color:inherit}
+        html[data-theme] .from-blue-400,html[data-theme] .bg-gradient-to-br.from-blue-400{background-color:var(--pri);color:var(--on)}
+        html[data-theme] .hover\:bg-emerald-700:hover,html[data-theme] .hover\:bg-blue-700:hover,html[data-theme] .hover\:from-emerald-700:hover{background-color:var(--pri);color:var(--on);opacity:.88}
+        html[data-theme] .text-white{color:#fff}
+        html[data-theme] .bg-blue-500.text-white,html[data-theme] .bg-blue-600.text-white,html[data-theme] .bg-emerald-600.text-white,html[data-theme] [class*="from-"].text-white,html[data-theme] .btn-gradient-blue.text-white{color:var(--on)}
+        html[data-theme] .status-btn.active-none{background:rgba(var(--w),.06);color:var(--mut);border-color:rgba(var(--w),.14)}
+        html[data-theme] .status-btn.active-full *{color:inherit}
+        html[data-theme] [class*="bg-green-"],html[data-theme] .bg-amber-400{color:#000}
+        html[data-theme] .bg-green-500{background-color:var(--gr)}
+        html[data-theme] .bg-gray-300{background-color:rgba(var(--w),.3)}
+        html[data-theme] table,html[data-theme] th,html[data-theme] td{color:var(--fg);border-color:rgba(var(--w),.1)}
+        html[data-theme] [class*="divide-"]>*{border-color:rgba(var(--w),.1)}
+        html[data-theme] .placeholder-slate-400::placeholder,html[data-theme] input::placeholder{color:var(--mut)}
+        #chibiSpeechBubble{background:var(--card)!important;color:var(--fg)!important;border:1px solid rgba(var(--w),.2)!important}
+        #chibiSpeechBubble>div{background:var(--card)!important;border-color:rgba(var(--w),.2)!important}
+        #chibiEyes span,#chibiMouth{background:#fff!important}
+        #chibiBubbleContainer{right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}
+        /* popup: nội dung ảnh hóa đơn + minh chứng */
+        .wk-fr{display:flex;flex-direction:column;gap:8px;flex:1;min-height:0}
+        .wk-r .wk-img{min-height:210px}
+        .wk-empty{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:13px;color:#8e8e93;background:rgba(var(--w),.04)}
+        .wk-empty i{font-size:26px}
+        .wk-img.empty{cursor:default;border-style:dashed}.wk-img.empty .wk-empty{display:flex}.wk-img.empty img,.wk-img.empty .zm{display:none}
+        .wk-m{max-height:min(92vh,900px);max-height:min(92dvh,900px)}
+        .wk-l,.wk-r{max-height:min(92vh,900px);max-height:min(92dvh,900px)}
+        /* laptop */
+        @media(min-width:1024px){
+          html[data-theme] main#publicView>.grid>.space-y-6:last-child{position:sticky;top:96px;align-self:start;max-height:calc(100vh - 116px);overflow-y:auto;scrollbar-width:none}
+          html[data-theme] main#publicView>.grid>.space-y-6:last-child::-webkit-scrollbar{display:none}
+        }
+        @media(min-width:1280px){html[data-theme] body{font-size:15px}}
+        /* mobile */
+        @media(max-width:820px){
+          body{padding-bottom:calc(5rem + env(safe-area-inset-bottom))}
+          html[data-theme] #totalBillDisplay{font-size:clamp(36px,12vw,56px)}
+          html[data-theme] .modal-overlay{padding:0!important;align-items:flex-end!important}
+          html[data-theme] .modal-overlay>.wk-m{width:100%!important;max-height:94dvh;border-radius:28px 28px 0 0;display:grid;grid-template-columns:1fr!important;overflow-y:auto;overscroll-behavior:contain}
+          html[data-theme] .modal-overlay>div:not(.wk-m){max-width:100%;border-radius:28px 28px 0 0}
+          .wk-x{position:sticky;top:10px;justify-self:end;margin:10px 10px -46px 0;grid-row:1}
+          .wk-l,.wk-r{max-height:none!important;overflow:visible!important;padding:20px 18px}
+          .wk-l h3{padding-right:0}
+          .wk-m.wk-solo .wk-r{display:none}
+          .wk-r .wk-img{min-height:240px}
+          .wk-qr{min-height:0;padding:14px}.wk-qr img{max-width:300px}
+          .wk-total b{font-size:28px}
+          button,[onclick]{touch-action:manipulation}
+        }
+        @media(max-width:380px){.wk-row{font-size:13px;padding:10px 12px}.wk-l,.wk-r{padding:16px 14px}}
+        @media(max-width:820px) and (orientation:landscape){html[data-theme] .modal-overlay>.wk-m{max-height:100dvh;border-radius:20px 20px 0 0}}
+
+        /* ===== SỬA: chibi mắt/miệng, popup điểm danh ===== */
+        #chibiEyes span{background:#fff!important;box-shadow:0 0 0 1px rgba(0,0,0,.7),0 0 6px rgba(255,255,255,.55)!important}
+        #chibiMouth{background:#fff!important;box-shadow:0 0 0 1px rgba(0,0,0,.7)}
+        html[data-theme] .self-choice-btn.selected-full,html[data-theme] .self-choice-btn.selected-morning,html[data-theme] .self-choice-btn.selected-afternoon,html[data-theme] .self-choice-btn.selected-none{background:rgba(var(--w),.14);border:1px solid var(--fg);color:var(--fg);box-shadow:0 0 0 3px rgba(var(--w),.1)}
+        html[data-theme] .self-choice-btn p:first-of-type{color:var(--fg)}
+        html[data-theme] .self-choice-btn p+p{color:var(--mut)}
+        html[data-theme] #attendanceModal .status-btn{background:rgba(var(--w),.04);border:1px solid rgba(var(--w),.16);color:var(--soft)}
+        html[data-theme] #attendanceModal .status-btn:hover{background:rgba(var(--w),.1)}
+        html[data-theme] #attendanceModal .status-btn.active-full{background:var(--pri);color:var(--on);border-color:var(--pri);box-shadow:none}
+        html[data-theme] #attendanceModal .status-btn.active-morning{background:#fbbf24;color:#3b2300;border-color:#fbbf24}
+        html[data-theme] #attendanceModal .status-btn.active-afternoon{background:#34c759;color:#00210a;border-color:#34c759}
+        html[data-theme] #attendanceModal .status-btn.active-none{background:rgba(var(--w),.16);color:var(--fg);border-color:rgba(var(--w),.4)}
+        html[data-theme] #attendanceModal .ring-2,html[data-theme] #selfAttendanceModal .ring-2{--tw-ring-color:rgba(var(--w),.35);--tw-ring-offset-color:transparent}
+        html[data-theme] #selfAttendanceModal>div>div:first-child,html[data-theme] #attendanceModal>div>div:first-child{background:rgba(var(--w),.06)}
+        html[data-theme] #selfAttendanceModal>div>div:first-child *,html[data-theme] #attendanceModal>div>div:first-child *{color:var(--fg)}
+        html[data-theme] #selfAttendanceModal .bg-gradient-to-r.from-emerald-600,html[data-theme] #selfAttendanceModal button[onclick^="submit"]{background:var(--pri);color:var(--on);border-radius:99px}
+        html[data-theme] #selfAttendanceModal button[onclick^="submit"] *{color:var(--on)}
+        html[data-theme] #attendanceModal button[onclick^="save"]{background:var(--pri);color:var(--on);border-radius:99px}
+        html[data-theme] #attendanceModal button[onclick^="close"],html[data-theme] #selfAttendanceModal button[onclick^="close"]{color:var(--fg)}
+        html[data-theme] #attendanceModal [onclick^="applyToWholeWeek"]{background:rgba(var(--w),.08);color:var(--fg);border-color:rgba(var(--w),.2)}
+        html[data-theme] #attendanceModal [class*="bg-slate-50"],html[data-theme] #selfAttendanceModal [class*="bg-slate-50"]{background:transparent}
+        html[data-theme] #attendanceModal .bg-white,html[data-theme] #selfAttendanceModal .bg-white{background:transparent}
+        html[data-theme] #attendanceModal .bg-white.p-3,html[data-theme] #attendanceModal .bg-white.p-4{background:rgba(var(--w),.04)}
+        @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
     </style>
 </head>
 <body class="pb-24 md:pb-10 text-sm md:text-base">
@@ -322,6 +501,8 @@
                     <i class="fa-solid fa-file-invoice-dollar text-xs md:text-sm"></i>
                     <span class="hidden sm:inline">Hóa Đơn</span>
                 </button>
+
+                <button class="tg" onclick="toggleTheme()" title="Đổi giao diện sáng / tối" aria-label="Đổi giao diện"><i class="fa-solid fa-sun ts"></i><i class="fa-solid fa-moon tm"></i></button>
 
                 <button id="btnAdminLogout" onclick="logoutAdmin()" class="hidden w-9 h-9 md:w-10 md:h-10 rounded-xl bg-red-100 text-red-600 flex items-center justify-center shadow-sm hover:bg-red-200 transition-colors" title="Đăng xuất Admin">
                     <i class="fa-solid fa-sign-out-alt"></i>
@@ -476,33 +657,6 @@
                                     <i class="fa-solid fa-cloud-arrow-down"></i> <span id="lastUpdateDisplay">Đang tải...</span>
                                 </p>
                             </div>
-                        </div>
-                    </div>
-
-                    <div class="glass-panel rounded-[1.5rem] p-5 relative overflow-hidden bg-gradient-to-br from-blue-50 to-indigo-50/50">
-                        <div class="absolute -right-4 -bottom-4 opacity-10"><i class="fa-solid fa-building-columns text-6xl text-indigo-500"></i></div>
-                        <h3 class="font-bold text-slate-800 text-sm uppercase tracking-wider flex items-center gap-2 mb-4 relative z-10">
-                            <i class="fa-solid fa-building-columns text-indigo-500"></i> Chuyển khoản *
-                        </h3>
-                        <div class="bg-white/95 rounded-xl p-4 shadow-sm border border-white space-y-3 relative z-10">
-                            <div>
-                                <p class="text-[10px] text-slate-500 uppercase font-bold">Người thụ hưởng</p>
-                                <p class="font-black text-slate-800">Nguyễn Phạm Nhật Huy</p>
-                            </div>
-                            <div>
-                                <p class="text-[10px] text-slate-500 uppercase font-bold">Ngân hàng</p>
-                                <p class="font-bold text-slate-800">Agribank</p>
-                            </div>
-                            <div class="flex items-center justify-between bg-slate-50 p-2.5 rounded-lg border border-slate-100 mt-1">
-                                <div>
-                                    <p class="text-[10px] text-slate-500 uppercase font-bold">Số tài khoản</p>
-                                    <p class="font-black text-blue-700 tracking-wider">7105205478044</p>
-                                </div>
-                                <button onclick="copyBankAccount()" class="w-9 h-9 rounded-full bg-blue-100 text-blue-600 hover:bg-blue-500 hover:text-white transition-colors flex items-center justify-center shadow-sm" title="Sao chép STK">
-                                    <i class="fa-regular fa-copy"></i>
-                                </button>
-                            </div>
-                            <p class="text-[10px] text-slate-500 font-semibold mb-1 text-center">* Đại diện phòng gửi tiền Điện/Nước lên HTQL của trường</p>
                         </div>
                     </div>
 
@@ -840,81 +994,41 @@
             </div>
         </div>
 
-        <div id="billModal" class="fixed inset-0 z-50 flex items-center justify-center modal-overlay p-4 hide">
-            <div class="bg-white/95 backdrop-blur-xl rounded-[2rem] w-full max-w-xl max-h-[90vh] flex flex-col shadow-2xl overflow-hidden transform transition-all scale-95 opacity-0 border border-white">
-                <div class="p-5 md:p-6 bg-gradient-to-br from-blue-600 to-indigo-700 flex justify-between items-start relative overflow-hidden flex-shrink-0">
-                    <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
-                    <div class="relative z-10 text-white">
-                        <span class="bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-lg uppercase tracking-wider backdrop-blur-md border border-white/30 mb-2 inline-block shadow-sm">Báo Cáo Tổng Kết</span>
-                        <h3 class="text-2xl md:text-3xl font-black">Tháng <span id="billMonth">...</span></h3>
-                        <p class="text-blue-100 mt-0.5 font-medium text-xs md:text-sm flex items-center gap-1.5"><i class="fa-solid fa-location-dot"></i> Phòng B6203 - KTX</p>
+        <!-- POPUP HÓA ĐƠN: TRÁI = THÔNG TIN, PHẢI = ẢNH HÓA ĐƠN / MINH CHỨNG -->
+        <div id="billModal" class="fixed inset-0 z-50 flex items-center justify-center modal-overlay p-3 md:p-6 overflow-y-auto hide">
+            <div class="wk-m transform transition-all scale-95 opacity-0">
+                <button class="wk-x" onclick="closeModal('billModal')" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+                <div class="wk-l">
+                    <span class="wk-tag"><i class="fa-solid fa-file-invoice-dollar"></i> Báo cáo tổng kết</span>
+                    <h3>Tháng <span id="billMonth">...</span></h3>
+                    <p class="wk-sub"><i class="fa-solid fa-location-dot"></i> Phòng B6203 - KTX</p>
+                    <div class="wk-list">
+                        <div class="wk-row"><span><i class="fa-solid fa-bolt mr-2"></i>Tiền điện</span><b id="billTotalElec">0đ</b></div>
+                        <div class="wk-row"><span><i class="fa-solid fa-droplet mr-2"></i>Tiền nước</span><b id="billTotalWater">0đ</b></div>
+                        <div class="wk-row"><span><i class="fa-solid fa-receipt mr-2"></i>Tổng phí khác</span><b id="billTotalFees">0đ</b></div>
+                        <div class="wk-row"><span><i class="fa-solid fa-cart-shopping mr-2"></i>Tổng quỹ chung</span><b id="billTotalShared">0đ</b></div>
+                        <div class="wk-row"><span><i class="fa-regular fa-calendar mr-2"></i>Tổng số ngày ở</span><b id="billTotalDays">0 ngày</b></div>
+                        <div class="wk-row"><span><i class="fa-solid fa-coins mr-2"></i>Đơn giá / ngày</span><b id="billRate">0đ</b></div>
                     </div>
-                    <button onclick="closeModal('billModal')" class="w-10 h-10 rounded-full bg-white/20 hover:bg-white/40 flex items-center justify-center text-white transition-colors z-10 backdrop-blur-md border border-white/20">
-                        <i class="fa-solid fa-xmark text-lg"></i>
-                    </button>
+                    <div class="wk-total"><div><small>Tổng chi phí</small><b id="billGrandTotal">0đ</b></div></div>
                 </div>
-                
-                <div class="p-4 md:p-6 overflow-y-auto flex-1 bg-slate-50/60 space-y-6">
-                    <div class="bg-white rounded-2xl p-5 border border-blue-100 shadow-sm">
-                        <h4 class="text-xs font-extrabold text-blue-500 uppercase tracking-wider mb-4 flex items-center gap-2 border-b border-slate-100 pb-3">
-                            <i class="fa-solid fa-calculator"></i> Thông số chung
-                        </h4>
-                        <div class="grid grid-cols-2 gap-y-3 gap-x-4 text-sm">
-                            <div class="text-slate-500 font-medium">Tiền điện:</div>
-                            <div class="font-bold text-slate-800 text-right" id="billTotalElec">0đ</div>
-                            
-                            <div class="text-slate-500 font-medium">Tiền nước:</div>
-                            <div class="font-bold text-slate-800 text-right" id="billTotalWater">0đ</div>
-
-                            <div class="text-slate-500 font-medium">Tổng phí khác:</div>
-                            <div class="font-bold text-slate-800 text-right" id="billTotalFees">0đ</div>
-                            
-                            <div class="text-slate-500 font-medium">Tổng quỹ chung:</div>
-                            <div class="font-bold text-slate-800 text-right" id="billTotalShared">0đ</div>
-                            
-                            <div class="col-span-2 border-t border-dashed border-slate-200 my-1"></div>
-                            
-                            <div class="text-slate-600 font-bold text-base">Tổng chi phí:</div>
-                            <div class="font-black text-blue-600 text-xl text-right" id="billGrandTotal">0đ</div>
-                            
-                            <div class="text-slate-500 font-medium mt-2">~ Tổng số ngày ở:</div>
-                            <div class="font-bold text-slate-800 text-right mt-2" id="billTotalDays">0 ngày</div>
-                            
-                            <div class="text-slate-700 bg-blue-50 px-2 py-1.5 rounded-lg font-semibold">Đơn giá / ngày:</div>
-                            <div class="font-black text-blue-700 text-right bg-blue-50 px-2 py-1.5 rounded-lg" id="billRate">0đ</div>
+                <div class="wk-r">
+                    <div class="wk-fr">
+                        <p class="wk-ph"><i class="fa-solid fa-file-invoice"></i> Hóa đơn</p>
+                        <div class="wk-img" onclick="openBillImageViewer(BILL_IMAGE_URL)">
+                            <img id="billPreviewImage" src="" alt="Hóa đơn tiền điện nước phòng B06203" loading="lazy" onerror="handleBillImageError(this)">
+                            <span class="zm"><i class="fa-solid fa-expand"></i> Phóng to</span>
                         </div>
                     </div>
-                    
-                    <div>
-                        <div class="flex items-center justify-between mb-3 px-1">
-                            <h4 class="text-xs font-extrabold text-slate-600 uppercase tracking-wider flex items-center gap-2">
-                                <i class="fa-solid fa-file-invoice text-blue-600 text-sm"></i> Hóa đơn
-                            </h4>
+                    <div class="wk-fr">
+                        <p class="wk-ph"><i class="fa-solid fa-camera-retro"></i> Minh chứng</p>
+                        <div class="wk-img empty" id="proofBox" onclick="openProofViewer()">
+                            <img id="proofPreviewImage" src="" alt="Ảnh minh chứng" loading="lazy" onerror="document.getElementById('proofBox').classList.add('empty')">
+                            <div class="wk-empty"><i class="fa-regular fa-image"></i><span>Chưa có ảnh minh chứng</span></div>
+                            <span class="zm"><i class="fa-solid fa-expand"></i> Phóng to</span>
                         </div>
-
-                        <div class="bill-a4-half-container bg-slate-900 border-2 border-slate-200/80 group" onclick="openBillImageViewer()">
-                            <img id="billPreviewImage" 
-                                 src="" 
-                                 alt="Hóa đơn tiền điện nước phòng B06203" 
-                                 class="w-full h-full object-contain bg-slate-800 group-hover:scale-105 transition-transform duration-300"
-                                 loading="lazy"
-                                 onerror="handleBillImageError(this)">
-                            
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent flex flex-col justify-end p-4 opacity-90 group-hover:opacity-100 transition-opacity">
-                                <div class="flex items-center justify-between text-white">
-                                    <div class="flex items-center gap-2">
-                                        <div class="w-8 h-8 rounded-full bg-blue-500/80 flex items-center justify-center text-xs backdrop-blur-sm">
-                                            <i class="fa-solid fa-expand"></i>
-                                        </div>
-                                        <span class="text-xs font-extrabold tracking-wide drop-shadow-md">Xem chi tiết</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <p class="text-[11px] text-slate-400 text-center font-medium mt-2">
-                            <i class="fa-regular fa-hand-pointer mr-1"></i> Nhấp trực tiếp vào ảnh để xem rõ hơn
-                        </p>
                     </div>
+                    <p class="wk-hint">Bấm vào ảnh để xem rõ hơn</p>
                 </div>
             </div>
         </div>
@@ -968,96 +1082,42 @@
             </div>
         </div>
 
-        <!-- MODAL CHI TIẾT ĐÓNG TIỀN THÀNH VIÊN - ẨN ẢNH QR TRỰC TIẾP TỐI ƯU TỐC ĐỘ LOADING -->
-        <div id="memberBillModal" class="fixed inset-0 z-50 flex items-center justify-center modal-overlay p-4 hide">
-             <div class="bg-white rounded-[2rem] w-full max-w-md max-h-[95vh] flex flex-col shadow-2xl overflow-hidden transform transition-all scale-95 opacity-0 border border-slate-200">
-                 <div class="p-4 border-b border-slate-100 flex justify-between items-center bg-white flex-shrink-0 relative">
-                    <div class="absolute inset-0 bg-gradient-to-r from-blue-50 to-transparent pointer-events-none"></div>
-                    <div class="flex items-center gap-3 relative z-10">
-                        <div class="w-12 h-12 rounded-full bg-blue-500 text-white flex items-center justify-center font-black text-xl shadow-md shadow-blue-500/30" id="mbAvatar">A</div>
+        <!-- POPUP THANH TOÁN: TRÁI = THÔNG TIN, PHẢI = ẢNH QR TRỰC TIẾP -->
+        <div id="memberBillModal" class="fixed inset-0 z-50 flex items-center justify-center modal-overlay p-3 md:p-6 overflow-y-auto hide">
+            <div id="mbDialog" class="wk-m wk-narrow transform transition-all scale-95 opacity-0">
+                <button class="wk-x" onclick="closeModal('memberBillModal')" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+                <div class="wk-l">
+                    <div class="flex items-center gap-3 pr-10">
+                        <div class="wk-av" id="mbAvatar">A</div>
                         <div>
-                            <h3 class="font-black text-slate-800 text-xl" id="mbName">Tên</h3>
-                            <div class="flex items-center gap-2 mt-0.5">
-                                <span class="text-[11px] font-bold text-blue-700 bg-blue-100 px-2 py-0.5 rounded-md" id="mbDays">0 ngày</span>
-                                <span class="text-[11px] font-semibold text-slate-500" id="mbMonthTextSpan">Tháng ...</span>
-                            </div>
+                            <h3 id="mbName" style="font-size:24px;margin:0;padding:0">Tên</h3>
+                            <p class="wk-sub"><span id="mbDays">0 ngày</span> · <span id="mbMonthTextSpan">Tháng ...</span></p>
                         </div>
                     </div>
-                     <button onclick="closeModal('memberBillModal')" class="w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 transition-colors relative z-10">
-                         <i class="fa-solid fa-xmark text-lg"></i>
-                     </button>
-                 </div>
-
-                 <div class="p-5 space-y-5 bg-slate-50/50 overflow-y-auto flex-1">
-                     <div id="mbDeductionContainer">
-                        <div class="bg-emerald-50 rounded-2xl p-4 border border-emerald-100 shadow-sm">
-                            <h4 class="text-[11px] font-extrabold text-emerald-600 uppercase tracking-wider mb-2">Ứng trước</h4>
-                            <div class="flex justify-between items-center mb-2">
-                                <span class="text-sm font-semibold text-emerald-800">Tổng tiền đã ứng:</span>
-                                <span class="font-black text-emerald-600 text-lg" id="mbAdvance">0đ</span>
-                            </div>
-                            <div class="text-[11px] text-emerald-700/80 pl-3 border-l-2 border-emerald-300 mt-2 space-y-1" id="mbItemsList"></div>
+                    <div id="mbDeductionContainer">
+                        <div class="wk-note">
+                            <div class="flex justify-between items-center"><span class="text-sm" style="color:var(--mut)">Tiền đã ứng trước</span><b class="text-lg" style="color:var(--gr)" id="mbAdvance">0đ</b></div>
+                            <div class="text-xs mt-2 space-y-1" style="color:var(--mut)" id="mbItemsList"></div>
                         </div>
                     </div>
-
-                    <div class="text-center pt-2">
-                        <div class="inline-block bg-white px-6 py-4 rounded-3xl border-2 border-dashed border-slate-200 w-full shadow-sm relative overflow-hidden">
-                            <p class="text-[11px] font-extrabold text-slate-400 uppercase tracking-wider mb-1" id="mbFinalStatusText">CẦN THANH TOÁN</p>
-                            <p class="text-4xl font-black tracking-tighter" id="mbFinalAmount" style="line-height: 1.1;">0đ</p>
-                        </div>
+                    <div class="wk-total"><div><small id="mbFinalStatusText">CẦN THANH TOÁN</small><b id="mbFinalAmount">0đ</b></div></div>
+                    <div id="mbQRContainer" class="hide flex-col gap-2" style="display:flex;flex-direction:column;gap:8px">
+                        <div class="wk-cp"><div><small>Số tiền chuyển</small><p id="mbCopyAmountDisplay">0đ</p></div>
+                            <button onclick="copyToClipboard(document.getElementById('mbCopyAmountDisplay').getAttribute('data-raw'), 'Đã sao chép số tiền!')"><i class="fa-regular fa-copy"></i> Sao chép</button></div>
+                        <div class="wk-cp"><div><small>Ngân hàng</small><p id="mbBankName"></p></div></div>
+                        <div class="wk-cp"><div><small>Số tài khoản</small><p id="mbBankAccount"></p></div>
+                            <button onclick="copyToClipboard(BANK_ACCOUNT, 'Đã sao chép STK!')"><i class="fa-regular fa-copy"></i> Sao chép</button></div>
+                        <div class="wk-cp"><div><small>Nội dung chuyển khoản</small><p id="mbQRText"></p></div>
+                            <button onclick="copyToClipboard(document.getElementById('mbQRText').innerText, 'Đã sao chép nội dung CK!')"><i class="fa-regular fa-copy"></i> Sao chép</button></div>
                     </div>
-
-                    <!-- KHU VỰC THÔNG TIN CHUYỂN KHOẢN (ĐÃ ẨN ẢNH QR - CHỈ GIỮ LẠI SỐ TIỀN, NỘI DUNG VÀ NÚT TẢI QR) -->
-                    <div id="mbQRContainer" class="mt-2 flex flex-col items-center justify-center p-5 bg-gradient-to-b from-blue-50 to-white rounded-3xl border border-blue-200 shadow-sm hide">
-                        <p class="text-xs font-bold text-blue-700 uppercase tracking-wider mb-3 flex items-center gap-2">
-                            <i class="fa-solid fa-building-columns text-base"></i> Thông tin chuyển khoản nhanh
-                        </p>
-
-                        <div class="w-full space-y-2.5">
-                            <div class="flex items-center justify-between bg-white p-3 rounded-xl border border-blue-100 shadow-xs">
-                                <div>
-                                    <p class="text-[10px] text-slate-400 uppercase font-bold">Số tiền chuyển</p>
-                                    <p class="font-black text-blue-700 text-base" id="mbCopyAmountDisplay">0đ</p>
-                                </div>
-                                <button onclick="copyToClipboard(document.getElementById('mbCopyAmountDisplay').getAttribute('data-raw'), 'Đã sao chép số tiền!')" class="px-3 py-1.5 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-700 font-bold text-xs flex items-center gap-1.5 transition-colors shadow-xs">
-                                    <i class="fa-regular fa-copy"></i> Sao chép
-                                </button>
-                            </div>
-
-                            <div class="flex items-center bg-white p-3 rounded-xl border border-blue-100 shadow-xs">
-                                <div>
-                                    <p class="text-[10px] text-slate-400 uppercase font-bold">Tên ngân hàng</p>
-                                    <p class="font-bold text-slate-800 text-sm" id="mbBankName"></p>
-                                </div>
-                            </div>
-
-                            <div class="flex items-center justify-between bg-white p-3 rounded-xl border border-blue-100 shadow-xs">
-                                <div>
-                                    <p class="text-[10px] text-slate-400 uppercase font-bold">Số tài khoản</p>
-                                    <p class="font-black text-slate-800 text-sm tracking-wider" id="mbBankAccount"></p>
-                                </div>
-                                <button onclick="copyToClipboard(BANK_ACCOUNT, 'Đã sao chép STK!')" class="px-3 py-1.5 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-700 font-bold text-xs flex items-center gap-1.5 transition-colors flex-shrink-0 shadow-xs">
-                                    <i class="fa-regular fa-copy"></i> Sao chép
-                                </button>
-                            </div>
-
-                            <div class="flex items-center justify-between bg-white p-3 rounded-xl border border-blue-100 shadow-xs">
-                                <div class="overflow-hidden pr-2">
-                                    <p class="text-[10px] text-slate-400 uppercase font-bold">Nội dung chuyển khoản</p>
-                                    <p class="font-bold text-slate-800 text-xs truncate" id="mbQRText"></p>
-                                </div>
-                                <button onclick="copyToClipboard(document.getElementById('mbQRText').innerText, 'Đã sao chép nội dung CK!')" class="px-3 py-1.5 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-700 font-bold text-xs flex items-center gap-1.5 transition-colors flex-shrink-0 shadow-xs">
-                                    <i class="fa-regular fa-copy"></i> Sao chép
-                                </button>
-                            </div>
-                        </div>
-
-                        <button onclick="downloadQR()" class="mt-4 w-full bg-slate-800 hover:bg-slate-900 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 transition-colors shadow-md text-sm">
-                            <i class="fa-solid fa-download"></i> Lấy mã QR
-                        </button>
-                    </div>
-                 </div>
-             </div>
+                </div>
+                <div class="wk-r">
+                    <p class="wk-ph"><i class="fa-solid fa-qrcode"></i> Quét mã để thanh toán</p>
+                    <div class="wk-qr" id="mbQRBox"><img id="mbQRImage" src="" alt="Mã QR thanh toán" onload="this.parentNode.classList.add('ok')" onerror="this.parentNode.classList.add('ok');this.alt='Không tải được mã QR'"></div>
+                    <button onclick="downloadQR()" class="wk-btn"><i class="fa-solid fa-download"></i> Lưu ảnh mã QR</button>
+                    <p class="wk-hint">Số tiền và nội dung đã được điền sẵn trong mã</p>
+                </div>
+            </div>
         </div>
 
     </div>
@@ -1073,16 +1133,15 @@
 
         <div class="relative cursor-pointer" onclick="triggerChibiInteraction()">
             <!-- Glow Shadow Pastel Ocean -->
-            <div class="absolute inset-0 rounded-full blur-2xl transition-all duration-700 w-20 h-20 -translate-x-1.5 -translate-y-1.5" style="background: radial-gradient(circle, rgba(56, 189, 248, 0.45) 0%, rgba(14, 165, 233, 0.25) 50%, transparent 70%); animation: 2s ease-in-out infinite alternate siri-glow-pulse;"></div>
+            <div class="absolute inset-0 rounded-full blur-2xl transition-all duration-700 w-20 h-20 -translate-x-1.5 -translate-y-1.5" style="background: radial-gradient(circle, rgba(142, 142, 147, 0.45) 0%, rgba(99, 99, 102, 0.25) 50%, transparent 70%); animation: 2s ease-in-out infinite alternate siri-glow-pulse;"></div>
             
             <!-- Chibi Morphing Bubble Body -->
-            <div class="relative z-10 w-[60px] h-[60px] sm:w-[68px] sm:h-[68px] overflow-hidden shadow-2xl transition-transform duration-300 group-hover:scale-110" style="animation: 3.5s ease-in-out 0s infinite normal none running siri-morph-active; border-radius: 42% 58% 50% 50% / 50% 42% 58% 50%; box-shadow: rgba(14, 165, 233, 0.4) 0px 12px 28px -6px;">
-                <div class="absolute inset-0" style="background: radial-gradient(circle at 35% 35%, rgba(186, 230, 253, 0.95) 0%, rgba(56, 189, 248, 0.85) 45%, rgba(14, 165, 233, 0.95) 100%);"></div>
-                <div class="absolute inset-[-20%] rounded-full" style="background: conic-gradient(transparent 0%, rgba(255, 255, 255, 0.7) 15%, transparent 30%, rgba(56, 189, 248, 0.6) 50%, transparent 65%, rgba(186, 230, 253, 0.7) 80%, transparent 100%); filter: blur(6px); animation: 4s linear 0s infinite normal none running siri-rotate-1;"></div>
-                <div class="absolute inset-[-15%] rounded-full" style="background: conic-gradient(from 120deg, transparent 0%, rgba(125, 211, 252, 0.5) 20%, transparent 40%, rgba(14, 165, 233, 0.4) 60%, transparent 80%, rgba(56, 189, 248, 0.5) 95%, transparent 100%); filter: blur(5px); animation: 5s linear 0s infinite normal none running siri-rotate-2;"></div>
-                <div class="absolute inset-[25%] rounded-full" style="background: radial-gradient(circle, rgba(255, 255, 255, 0.6) 0%, rgba(186, 230, 253, 0.2) 50%, transparent 70%); filter: blur(3px);"></div>
-                <div class="absolute inset-0 rounded-[inherit]" style="background: radial-gradient(circle at 36% 30%, transparent 35%, rgba(3, 105, 161, 0.25) 65%, rgba(2, 132, 199, 0.5) 100%); box-shadow: rgba(2, 132, 199, 0.5) -4px -6px 12px inset, rgba(255, 255, 255, 0.6) 2px 3px 6px inset;"></div>
-                <div class="absolute rounded-full" style="left: 20%; top: 14%; width: 34%; height: 24%; background: radial-gradient(rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0.2) 50%, transparent 75%); filter: blur(2px); transform: rotate(-25deg);"></div>
+            <div class="relative z-10 w-[60px] h-[60px] sm:w-[68px] sm:h-[68px] overflow-hidden shadow-2xl transition-transform duration-300 group-hover:scale-110" style="animation: 3.5s ease-in-out 0s infinite normal none running siri-morph-active; border-radius: 42% 58% 50% 50% / 50% 42% 58% 50%; box-shadow: rgba(0, 0, 0, 0.55) 0px 12px 28px -6px;">
+                <div class="absolute inset-0" style="background: radial-gradient(circle at 35% 30%, #6c6c70 0%, #3a3a3e 45%, #121214 100%);"></div>
+                <div class="absolute inset-[-20%] rounded-full" style="background: conic-gradient(transparent 0%, rgba(255, 255, 255, 0.16) 15%, transparent 30%, rgba(142, 142, 147, 0.2) 50%, transparent 65%, rgba(229, 229, 234, 0.12) 80%, transparent 100%); filter: blur(6px); animation: 4s linear 0s infinite normal none running siri-rotate-1;"></div>
+                <div class="absolute inset-[-15%] rounded-full" style="background: conic-gradient(from 120deg, transparent 0%, rgba(199, 199, 204, 0.14) 20%, transparent 40%, rgba(99, 99, 102, 0.12) 60%, transparent 80%, rgba(142, 142, 147, 0.12) 95%, transparent 100%); filter: blur(5px); animation: 5s linear 0s infinite normal none running siri-rotate-2;"></div>
+                <div class="absolute inset-0 rounded-[inherit]" style="background: radial-gradient(circle at 36% 30%, transparent 35%, rgba(28, 28, 30, 0.25) 65%, rgba(10, 10, 12, 0.5) 100%); box-shadow: rgba(10, 10, 12, 0.5) -4px -6px 12px inset, rgba(255, 255, 255, 0.6) 2px 3px 6px inset;"></div>
+                <div class="absolute rounded-full" style="left: 20%; top: 14%; width: 34%; height: 24%; background: radial-gradient(rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0.08) 50%, transparent 75%); filter: blur(2px); transform: rotate(-25deg);"></div>
             </div>
 
             <!-- Chibi Eyes & Dynamic Mouth -->
@@ -1102,6 +1161,8 @@
         const BANK_NAME = "Agribank";
         const BANK_ACCOUNT = "7105205478044";
         
+        // Dán link ảnh minh chứng (chuyển khoản, biên lai...) vào đây; để trống thì hiện khung trống
+        let PROOF_IMAGE_URL = "";
         let BILL_IMAGE_URL = "https://cdn.phototourl.com/member/2026-11-09-03639242-7964-417d-a94f-b3d658fa7321.png";
 
         // Chỉnh tháng, chi phí và thành viên tại đây; Google Sheets lưu điểm danh và các món quỹ chung.
@@ -1410,18 +1471,22 @@
             const zoomableImg = document.getElementById('zoomableImage');
             if (previewImg) previewImg.src = url;
             if (zoomableImg) zoomableImg.src = url;
+            const proofImg = document.getElementById('proofPreviewImage'), proofBox = document.getElementById('proofBox');
+            if (proofImg && proofBox) {
+                if (PROOF_IMAGE_URL) { proofImg.src = PROOF_IMAGE_URL; proofBox.classList.remove('empty'); }
+                else { proofBox.classList.add('empty'); }
+            }
         }
+        function openProofViewer() { if (PROOF_IMAGE_URL) openBillImageViewer(PROOF_IMAGE_URL); }
 
         function handleBillImageError(img) {
             img.onerror = null;
             img.src = "https://placehold.co/600x850/1e293b/94a3b8?text=Hoa+Don+Tien+KTX";
         }
 
-        function openBillImageViewer() {
+        function openBillImageViewer(url) {
             const zoomImg = document.getElementById('zoomableImage');
-            if (!zoomImg.src) {
-                zoomImg.src = BILL_IMAGE_URL;
-            }
+            zoomImg.src = url || BILL_IMAGE_URL;
             showModal('billImageModal');
             resetZoom();
         }
@@ -2422,7 +2487,7 @@
             
             if (member.netAmount > 0) {
                 finalTextEl.innerText = "CẦN THANH TOÁN";
-                finalAmountEl.className = "text-4xl font-black tracking-tighter text-blue-600";
+                finalAmountEl.className = '';
                 
                 const rawMonth = removeVietnameseTones(state.config.month); 
                 const monthStr = rawMonth.match(/\d+/) ? rawMonth.match(/\d+/)[0] : rawMonth;
@@ -2433,10 +2498,14 @@
                 document.getElementById('mbCopyAmountDisplay').innerText = formatMoney(transferAmount) + 'đ';
                 document.getElementById('mbCopyAmountDisplay').setAttribute('data-raw', transferAmount);
                 qrContainer.classList.remove('hide');
+document.getElementById('mbDialog').classList.remove('wk-solo');
+const qrBox = document.getElementById('mbQRBox'); qrBox.classList.remove('ok');
+document.getElementById('mbQRImage').src = `https://img.vietqr.io/image/${BANK_BIN}-${BANK_ACCOUNT}-compact2.png?amount=${transferAmount}&addInfo=${encodeURIComponent(transferMessage)}`;
             } else {
                 finalTextEl.innerText = member.netAmount < 0 ? "NHẬN LẠI TIỀN QUỸ" : "ĐÃ HÒA VỐN";
-                finalAmountEl.className = `text-4xl font-black tracking-tighter ${member.netAmount < 0 ? 'text-emerald-500' : 'text-slate-400'}`;
-                qrContainer.classList.add('hide'); 
+                finalAmountEl.className = '';
+                qrContainer.classList.add('hide');
+document.getElementById('mbDialog').classList.add('wk-solo'); 
             }
 
             showModal('memberBillModal');
@@ -2591,6 +2660,11 @@
             } 
         }
         
+        function toggleTheme() {
+            const d = document.documentElement, n = d.dataset.theme === 'light' ? 'dark' : 'light';
+            d.dataset.theme = n;
+            try { localStorage.setItem('wiky-theme', n); } catch (e) {}
+        }
         function showBillPopup() { showModal('billModal'); }
         function showModal(id) { 
             const m = document.getElementById(id); 
